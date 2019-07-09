@@ -1,4 +1,9 @@
 # MongoDB
+1. Install MongoDB following the instructions here: [MongoDB](https://docs.mongodb.com/guides/server/install/)
+_Take note of the connection endpoint_
+2. Install MongoDB Compass following the instructions here: [MongoDB Compass](https://docs.mongodb.com/compass/current/install/)
+3. In Compass, create a new database named **TestResults **(or something else, just take note of the name for later)
+4. In the TestResults database, create 3 collections named **test_runs**, **test_suites** and **test_cases** (or something else, just take note of the name for later)
 
 # API
 1. Publish the project (TestResultRepoAPI) with the release-configuration
