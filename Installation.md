@@ -9,7 +9,7 @@ _Take note of the connection endpoint_
 1. Publish the project (TestResultRepoAPI) with the release-configuration
 2. Copy the contents of the **TestResultRepoApi/bin/Realease/Publish** folder to the machine that will host the API
 3. In the web.config, enter the correct values in the appSettings (Values are taken from the installation of MongoDB) 
-4. Create an IIS website where the physical path is the folder from step 2 (detailed information below)
+4. Create an IIS website where the physical path is the folder from step 2 (More info here: [How to set up your first IIS web site](https://support.microsoft.com/en-gb/help/323972/how-to-set-up-your-first-iis-web-site)
 
 # Console Application
 1. Build the project (TestResultRepoConsole) with the Release-configuration
@@ -20,8 +20,5 @@ _Take note of the connection endpoint_
 1. Publish the project (TestResultRepoWebSite) with the release-configuration
 2. Copy the contents of the TestResultRepoWebSite/bin/Realease/Publish folderto the machine that will host the API
 3. In the web.config, enter the correct for the APIBaseUrl appSetting (The Url of the API)
-4. Create an IIS website where the physical path is the folder from step 2 (detailed information below)
+4. Create an IIS website where the physical path is the folder from step 2 (More info here: [How to set up your first IIS web site](https://support.microsoft.com/en-gb/help/323972/how-to-set-up-your-first-iis-web-site)
 
-
-
-# Setting up a website in IIS
